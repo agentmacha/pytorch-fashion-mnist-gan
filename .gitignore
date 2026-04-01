@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+checkpoints/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
